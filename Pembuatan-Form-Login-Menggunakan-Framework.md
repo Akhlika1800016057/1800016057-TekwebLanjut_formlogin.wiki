@@ -31,6 +31,7 @@ Selanjutnya, buka file database.php pada notepad++.
 ![8](https://user-images.githubusercontent.com/62317429/86732325-2eb12a00-bfe5-11ea-9377-1c1a6ae71d24.jpg)
 
 Pada bagian username tambahkan root,  bagian database tambahkan nama database yang sudah dibuat sebelumnya yaitu praktikum, kemudian save file
+
 ![9](https://user-images.githubusercontent.com/62317429/86732327-2f49c080-bfe5-11ea-8fb8-e6fb6de45682.jpg)
 
 
@@ -38,54 +39,70 @@ Langkah berikutnya  buka file env pada notepad ++
 Hapus product pada bagian CI_ENVIRONTMENT, ganti menjadi development. Jangan lupa, ubah nama file env menjadi .env, karena  sangat berpengaruh dalam pebuatan form login ini.
 Lalu, untuk membuat form login, gunakan template agar lebih memudahkan. Disini saya menggunakan template dari Stisla.
 Pindahkan  beberapa  folder-folder pada stisla yang sudah didownload ke framework ci4 pada bagian public
+
 ![10](https://user-images.githubusercontent.com/62317429/86732335-307aed80-bfe5-11ea-8a54-b4906c7e61a7.jpg)
 
 Buat folder baru pada public dan beri nama template, kemudian paste semua folder yang sudah di copy kedalam folder template tersebut
+
 ![11](https://user-images.githubusercontent.com/62317429/86732338-31ac1a80-bfe5-11ea-80f0-3eca60896179.jpg)
 
 Selanjutnya,  buat folder baru pada folder views dengan nama templates, lalu masukkan folder-folder templates pada public kedalam folder template pada views. Buat beberapa file pada folder templates pada views, diantaranya file content.php, header.php, footer.php dan wrapper.php pada folder templates. Kemudian 2 file yaitu file login.php dan register.php pada folder views
+
 ![12](https://user-images.githubusercontent.com/62317429/86732343-32dd4780-bfe5-11ea-8eda-b41894aea2b5.jpg)
 
 ![13](https://user-images.githubusercontent.com/62317429/86732347-3375de00-bfe5-11ea-874d-6c4bbc304560.jpg)
 
 Buka folder public, kemudian buka folder pages lalu cari file auth-login.html, yang mana file ini merupakan form login dalam bentuk templates. buka pada notepad++
+
 ![14](https://user-images.githubusercontent.com/62317429/86732349-340e7480-bfe5-11ea-9d7a-a2a4c6504492.jpg)
 
 Kemudian copy dan pindahkan pada file login.php yang sudah dibuka pada notepad++
+
 ![15](https://user-images.githubusercontent.com/62317429/86732356-340e7480-bfe5-11ea-9526-ab095bb57547.jpg)
 
 Lalu pecah code menjadi 3 bagian, dimana bagian header akan dimasukkan kedalam file header.php, bagian footer pada file footer.php dan bagian login atau isinya pada file login.php
 
 HEADER
+
+
 ![16](https://user-images.githubusercontent.com/62317429/86732363-353fa180-bfe5-11ea-91ff-1890f77f6489.jpg)
 
 FOOTER
+
 ![17](https://user-images.githubusercontent.com/62317429/86732372-3670ce80-bfe5-11ea-90a0-4b8f8f929dac.jpg)
 
 
 LOGIN
+
 ![18](https://user-images.githubusercontent.com/62317429/86732379-383a9200-bfe5-11ea-81c0-77c1fce067c3.jpg)
 
 Lalu buat file user.php  pada folder controller 
 Setelah itu, pada file content.php buat code pemanggilan pada folder controllers
+
 ![21](https://user-images.githubusercontent.com/62317429/86732828-92d3ee00-bfe5-11ea-8f62-217b5c434c8a.jpg)
 
 Pada file wrapper.php
+
+
 ![22](https://user-images.githubusercontent.com/62317429/86732840-95cede80-bfe5-11ea-8d84-c66b540e9c37.jpg)
 
 Pada folder controllers file user, buat code untuk memberi judul pada form yang akan dibuat. Lalu juga pada file header.php dibagian title ganti title menjadi Form login.
+
 ![23](https://user-images.githubusercontent.com/62317429/86732844-96677500-bfe5-11ea-9f89-b33b6d5d09e1.jpg)
 
 ![24](https://user-images.githubusercontent.com/62317429/86732847-97000b80-bfe5-11ea-8f99-9658b9b80d44.jpg)
 
 Lalu coba run project
+
 ![25](https://user-images.githubusercontent.com/62317429/86732861-9a939280-bfe5-11ea-8c0e-06a27f7c20fe.jpg)
 
  Agar bisa dijalankan jangan lupa lakukan configurasi pada file routes di folder config dengan cara
 Ganti home pada code dengan user, berfungsi agar form dapat ditampilkan
+
 ![26J](https://user-images.githubusercontent.com/62317429/86732869-9bc4bf80-bfe5-11ea-892f-26ca0d156fd3.jpg)
 
 Lalu agar form dapat sesuai dengan template yang sudah didownload, maka tambahkan base_url pada file header.php dan footer.php. Sesuaikan pemanggilan nama folder dengan folder template yang sudah didownload sehingga tampilannya akan seperti gambar dibawah ini
+
 ![27](https://user-images.githubusercontent.com/62317429/86732880-9cf5ec80-bfe5-11ea-8858-91a1c82e05cf.jpg)
 
 Selanjutnya ubah logo dengan cara menambahkan nama gambar pada bagian file login.php. jangan lupa gambar yang ingin ditambahkan harus disimpan kedalam folder assets. Dan jika ingin mengganti gambar sesuai keinginan, cukup ubahdan tambahkan nama gambar atau icon pada bagian assets dalam file login.php
@@ -93,6 +110,7 @@ Selanjutnya ubah logo dengan cara menambahkan nama gambar pada bagian file login
 
 
 Sehingga akan menjadi seperti gambar dibawah ini
+
 ![29](https://user-images.githubusercontent.com/62317429/86732893-9e271980-bfe5-11ea-9e3c-d63357bbb919.jpg)
 
 
@@ -143,12 +161,19 @@ Ketika Register di klik, maka akan kembali ke halaman utama yaitu halaman form l
 Karena kita sudah melakukan  redirect ke halaman utama.
 Yang akan dibuat selanjutnya yaitu, membuat alert atau tampilan berhasil jika selesai melakukan registrasi.
 Pertama, tambahkan alert pada file user.php
+
 ![41](https://user-images.githubusercontent.com/62317429/86732963-a8491800-bfe5-11ea-9172-be2944ba96f6.jpg)
+
 Kemudian pada file login.php
+
 ![42](https://user-images.githubusercontent.com/62317429/86732968-a8e1ae80-bfe5-11ea-9f8b-9921bb17d1ee.jpg)
+
 Sehingga ketika selesai melakukan registrasi, maka akan muncul seperti gambar dibawah ini
+
 ![43](https://user-images.githubusercontent.com/62317429/86732972-a97a4500-bfe5-11ea-8125-fbe68e95a935.jpg)
+
 Selanjutnya untuk login, ubah atau tambahkan kode pada beberapa file berikut.
+
 Pertama file user.php
  
 Kedua, file login.php
@@ -156,9 +181,11 @@ Kedua, file login.php
 Terakhir buat file koneksi.php untuk mengoneksikan antara form login dengan database yang sudah dibuat dengan cara menambahkan nama database pada codingan didalam file koneksi.php
  
 Nanti ketika email dan password yang dimasukkan tidak sesuai atau tidak terdaftar dalam database, maka akan keluar peringatan/warning
+
 ![image](https://user-images.githubusercontent.com/62317429/87140450-5f4bca80-c256-11ea-9d25-a7ff5fc21584.png)
 
 Dan hasilnya
+
 ![image](https://user-images.githubusercontent.com/62317429/87140506-7a1e3f00-c256-11ea-8bfd-1f036272008d.png)
 
 
