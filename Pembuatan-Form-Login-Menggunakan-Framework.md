@@ -178,8 +178,10 @@ Pertama file user.php
 ![user](https://user-images.githubusercontent.com/62317429/87142991-40e7ce00-c25a-11ea-93cf-91989a3e25a1.jpg)
  
 Kedua, file login.php
+![klogin](https://user-images.githubusercontent.com/62317429/87143852-ab4d3e00-c25b-11ea-9784-d721716b6a37.jpg)
  
 Terakhir buat file koneksi.php untuk mengoneksikan antara form login dengan database yang sudah dibuat dengan cara menambahkan nama database pada codingan didalam file koneksi.php
+![koneksi ](https://user-images.githubusercontent.com/62317429/87143865-b1431f00-c25b-11ea-81c0-d9db2e591102.jpg)
  
 Nanti ketika email dan password yang dimasukkan tidak sesuai atau tidak terdaftar dalam database, maka akan keluar peringatan/warning
 
