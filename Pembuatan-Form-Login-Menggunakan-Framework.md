@@ -175,6 +175,7 @@ Sehingga ketika selesai melakukan registrasi, maka akan muncul seperti gambar di
 Selanjutnya untuk login, ubah atau tambahkan kode pada beberapa file berikut.
 
 Pertama file user.php
+![user](https://user-images.githubusercontent.com/62317429/87142991-40e7ce00-c25a-11ea-93cf-91989a3e25a1.jpg)
  
 Kedua, file login.php
  
