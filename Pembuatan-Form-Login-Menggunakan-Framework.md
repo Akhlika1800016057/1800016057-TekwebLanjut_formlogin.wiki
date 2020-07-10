@@ -1,6 +1,7 @@
 
                                                   ***Cara Membuat Form Login menggunakan Codeigniter***
 Pertama, download framework ci 4 pada web resmi, kemudian file yang terdownload akan dalam bentuk zip. Ekstrak dan simpan kedalam folder htdocs di xampp
+
 ![1](https://user-images.githubusercontent.com/62317429/86732299-2953df80-bfe5-11ea-9cae-acdfce916840.jpg)
 
 Kemudian test instalasi Framework menggunakan CMD dengan perintah 
